@@ -23,7 +23,7 @@ To get your own copy of the repository:
 
     `cd deafrica-sandbox-notebooks`
 
-#### Recommended: getting access to the revised and updated notebooks and code on the `develop` branch of `dea-notebooks`
+#### Recommended: getting access to the revised and updated notebooks and code on the `develop` branch of `deafrica-sandbox-notebooks`
 
 6. The [`develop` branch located here](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/tree/develop) has become the default, with the master branch containing the 'stable release' built and tested code; you can checkout the `develop` branch by typing:
 
