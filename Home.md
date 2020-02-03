@@ -3,7 +3,7 @@
 ## Useful links
 
 * To see what data is available, use:
-    * [DE Africa Explorer](https://explorer.digitalearth.africa/ga_ls8c_gm_2_annuals) for browsing the data that is available within DE Africa's Sandbox environment
+    * [DE Africa Explorer](https://explorer.digitalearth.africa/) for browsing the data that is available within DE Africa's Sandbox environment
 * Explore DE Africa products on [DE Africa Maps](https://maps.digitalearth.africa/)
     * "Explore data" > "Analysis Ready Data > Surface Reflectance and Radar Backscatter"
     * "Explore data" > "Derived Data > Water and Vegetation"
