@@ -19,9 +19,9 @@
 ## Advanced: contributing back
 
 1. The previous steps allow you to load and run existing notebooks. To be able to write your own analyses and contribute back to the `deafrica-sandbox-notebooks` repository, follow this guide to get started with git:
-    * [DE Africa notebooks using git](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki): Git is a version-control software designed to help track changes to files and collaborate with multiple users on a project. Using git is the recommended workflow for working with `deafrica-sandbox-notebooks` as it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work.
+    * [DE Africa notebooks using git](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/wiki/Guide-to-using-DE-Africa-Notebooks-with-git): Git is a version-control software designed to help track changes to files and collaborate with multiple users on a project. Using git is the recommended workflow for working with `deafrica-sandbox-notebooks` as it makes it easy to stay up to date with the latest versions of functions and code, and makes it impossible to lose your work.
    
-2. When writing notebooks for your own analyses, copy and rename the [DE Africa Notebooks template notebook](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/DEAfrica_notebooks_template.ipynb). This template has been developed to make it easier to create new notebooks that meet all pull request checklist requirements. The template notebook contains a simple structure and useful general advice on writing and formatting Jupyter notebooks. 
+2. When writing notebooks for your own analyses, copy and rename the [DE Africa Notebooks template notebook](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/blob/develop/DEAfrica_notebooks_template.ipynb). This template has been developed to make it easier to create new notebooks that meet all pull request checklist requirements. The template notebook contains a simple structure and useful general advice on writing and formatting Jupyter notebooks. 
 
 3. When you're happy with the notebook, push it to Github and [create a pull request](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/pulls).
 
