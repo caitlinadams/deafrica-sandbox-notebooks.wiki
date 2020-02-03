@@ -1,4 +1,5 @@
-# Digital Earth Africa Notebooks wiki
+# Digital Earth Africa Notebooks wiki  <img align="right" src="https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/blob/master/Supplementary_data/DE_Africa_Logo_Stacked_RGB_small.jpg">
+
 
 ## Useful links
 
