@@ -1,4 +1,4 @@
-# Guide to using Git on the DE Africa Sandbox
+# Guide to using Git on the DE Africa Sandbox <img align="right" src="https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/blob/master/Supplementary_data/DE_Africa_Logo_Stacked_RGB_small.jpg">
 
 ## Setup
 On launch, the sandbox is pre-populated with notebooks from the `deafrica-sandbox-notebooks` repo.
