@@ -62,7 +62,6 @@ The `notebook-` preface will help people find branches where we’re making new 
 
 2. Your recent push should appear in yellow. Click the green "Compare and make pull request" button to the right.
 3. This will take you to the 'Open pull request' page. 
-Make sure you change the `base:` dropdown to set it to merge `branch_to_work_on` to `develop` (rather than `master`)
 4. Add a description of your changes, and select people you’d like to review it
 5. Post it in Slack and ask for feedback
 
