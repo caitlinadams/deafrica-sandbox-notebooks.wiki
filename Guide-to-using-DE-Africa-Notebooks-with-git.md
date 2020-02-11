@@ -25,7 +25,7 @@ To get your own copy of the repository:
 
 
 ## Starting a new branch
-1. Start a new branch (using `develop` as the base) by typing:
+1. Start a new branch (using `master` as the base) by typing:
     * If you are working on the Notebook refresh, name your `branch_to_work_on` in the following format: `notebook-notebookname`. 
 Replace `notebookname` with a simple unique name for the notebook you’re working on. 
 The `notebook-` preface will help people find branches where we’re making new notebooks
