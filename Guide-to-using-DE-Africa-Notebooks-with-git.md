@@ -23,11 +23,6 @@ To get your own copy of the repository:
 
     `cd deafrica-sandbox-notebooks`
 
-#### Recommended: getting access to the revised and updated notebooks and code on the `develop` branch of `deafrica-sandbox-notebooks`
-
-6. The [`develop` branch located here](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks/tree/develop) has become the default, with the master branch containing the 'stable release' built and tested code; you can checkout the `develop` branch by typing:
-
-    `git checkout --track origin/develop`
 
 ## Starting a new branch
 1. Start a new branch (using `develop` as the base) by typing:
@@ -35,7 +30,7 @@ To get your own copy of the repository:
 Replace `notebookname` with a simple unique name for the notebook you’re working on. 
 The `notebook-` preface will help people find branches where we’re making new notebooks
 
-    `git checkout -b branch_to_work_on develop`
+    `git checkout -b branch_to_work_on master`
 
 ## Working on an existing branch
 1. Checkout an existing branch by typing:
@@ -82,15 +77,15 @@ Make sure you change the `base:` dropdown to set it to merge `branch_to_work_on`
 ## Staying up-to-date
 * You should regularly run `git fetch` to check if your branch is behind what's on GitHub
     * You can update your branch by checking it out, then typing `git pull`
-    * You should regularly do this for the `develop` branch
+    * You should regularly do this for the `master` branch
 * If you're planning to perform a pull request, update the branch you want to merge to, and then merge it into your own branch to check for conflicts, for example:
 
-    `git checkout develop`
+    `git checkout master`
 
     `git pull`
 
     `git checkout branch_to_work_on`
 
-    `git merge develop`
+    `git merge master`
 
 * When the text message pops up to give the commit a name, it will be in the Vi editor. To accept the default message, hit `Esc` on your keyboard, followed by `:wq`
